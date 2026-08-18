@@ -65,5 +65,4 @@ src/
     home/ | programme/ | contact/   Page-specific sections
 ```
 
-Taperead Academy is a fictional educational brand created for assessment
-purposes.
+
